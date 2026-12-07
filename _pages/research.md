@@ -94,6 +94,10 @@ author_profile: true
 
 **Working Papers**
 
+[Peer Review and the Technical Soundness of Research: Evidence from Automated Audits of Political Science Working Papers](https://osf.io/preprints/socarxiv/zk26u) (with [Tak-Huen Chau](https://www.thchau.net/))
+
+[Electoral Systems and Resistance to Democratic Backsliding](https://osf.io/preprints/socarxiv/aqst2) (with Sean Gailmard and Carlo Prato)
+
 [Assumptions, Disagreement, and Overprecision: Theory and Evidence](https://osf.io/preprints/osf/mnv4k)  (with [Ned Augenblick](https://haas.berkeley.edu/faculty/augenblick-ned/), [Matthew Backus](https://mbackus.github.io/), and [Don Moore](http://learnmoore.org/about.html)). _Revise and Resubmit, Econometrica._
 
 [Information Theory and Biased Beliefs](https://osf.io/preprints/osf/vfqy2)
