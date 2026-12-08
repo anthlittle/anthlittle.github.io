@@ -7,7 +7,9 @@ author_profile: true
 
 **Peer-Reviewed**  **Publications**
 
-[How to Distinguish Motivated Reasoning from Bayesian Updating](https://link.springer.com/article/10.1007/s11109-024-09999-7). _Forthcoming, Political Behavior._
+[Biased Learning from Elections](https://doi.org/10.1177/09516298261470277) (with [Andrew Mack](https://sites.google.com/site/aemack315/) and [Thomas Pepinsky](http://tompepinsky.com/)). _Forthcoming, Journal of Theoretical Politics._
+
+[How to Distinguish Motivated Reasoning from Bayesian Updating](https://link.springer.com/article/10.1007/s11109-024-09999-7). 2025. _Political Behavior._
 
 [Social Segregation, Inter-group Contact, and Discriminatory Policing](https://www.cambridge.org/core/journals/political-science-research-and-methods/article/social-segregation-intergroup-contact-and-discriminatory-policing/313EE3D8E8901CC844091796BF0E81E1)  (with  [Ryan Hübert](https://ryanhubert.com/)). 2026. _Political Science Research and Methods_
 
@@ -101,8 +103,6 @@ author_profile: true
 [Assumptions, Disagreement, and Overprecision: Theory and Evidence](https://osf.io/preprints/osf/mnv4k)  (with [Ned Augenblick](https://haas.berkeley.edu/faculty/augenblick-ned/), [Matthew Backus](https://mbackus.github.io/), and [Don Moore](http://learnmoore.org/about.html)). _Revise and Resubmit, Econometrica._
 
 [Information Theory and Biased Beliefs](https://osf.io/preprints/osf/vfqy2)
-
-[Biased Learning from Elections](https://osf.io/q9zpm/) (with [Andrew Mack](https://sites.google.com/site/aemack315/) and [Thomas Pepinsky](http://tompepinsky.com/)). _Conditionally Accepted, Journal of Theoretical Politics._
 
 [Presidential Election Concessions](https://osf.io/preprints/osf/uhj7n_v4) (with [Anne Meng](http://www.annemeng.com/))
 
